@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "ways to start Metatrader4(MT4) from web url"
+title: "Ways to start Metatrader4(MT4) from web url"
 date: 2025-01-04 00:00:01
 category: "all"
 tags: [MT4 , Metatrader4 , web]
