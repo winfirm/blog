@@ -1,5 +1,5 @@
 ---
-title: al brooks price action
+title: AL brooks price action
 date: 2026-07-10
 layout: post
 category: "all"
