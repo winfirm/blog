@@ -6,6 +6,6 @@ category: "all"
 tags: [eidtor]
 ---
 
-# GitPage Posts Editor Coming
+GitPages Writer Coming
 
 Start writing here...
