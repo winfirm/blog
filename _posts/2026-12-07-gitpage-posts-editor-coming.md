@@ -1,11 +1,9 @@
 ---
-title: GitPages Writer Coming
+title: GitPages Writer
 date: 2026-12-07
 layout: post
 category: "all"
 tags: [eidtor]
 ---
 
-GitPages Writer Coming
-
-Start writing here...
+GitPages Writer, Help you write blog easyly
